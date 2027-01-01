@@ -43,6 +43,7 @@ Each skill's page has real examples of what to write.
 | **[founder-equity-split](founder-equity-split/)** | Splits startup equity between co-founders by actual contribution instead of a handshake 50/50. Calculates the split, sets the moment it freezes, covers what happens when someone leaves. |
 | **[meta-ads](meta-ads/)** | Audits, launches and optimises Facebook and Instagram campaigns against what a customer may actually cost you — not against dashboard metrics. Reads your live ad account. Changes nothing without your explicit yes. Requires the Meta ads connector. |
 | **[hermes-setup](hermes-setup/)** | Takes you from nothing to your own AI agent living on a server: where it should run, what it costs, what it is allowed to touch, and how to fix it when it breaks. Ten stages, built around never having to use the terminal. |
+| **[rils-ukrainskoiu](rils-ukrainskoiu/)** | Instagram Reels in Ukrainian: finds reels that beat their own account's usual views, writes and scores hooks, builds a shooting script, audits a profile. New, and adapted from an open-source pack (credited inside). |
 
 More coming: offers, funnels, hiring, agent operations.
 
@@ -119,6 +120,7 @@ npx skills add vitalii-matvieiev/skills --list
 | **[founder-equity-split](founder-equity-split/)** | Ділить частки в стартапі між співзасновниками за реальним внеском, а не за домовленістю «50 на 50 по руках». Рахує розподіл, визначає момент його заморозки, описує, що робити, коли хтось виходить. |
 | **[meta-ads](meta-ads/)** | Розбирає, запускає й оптимізує рекламу у Facebook та Instagram за тим, скільки насправді може коштувати клієнт, а не за метриками кабінету. Читає ваш живий рекламний акаунт. Нічого не змінює без вашого прямого «так». Потрібен конектор реклами Meta. |
 | **[hermes-setup](hermes-setup/)** | Веде від нуля до власного AI-агента, який живе на сервері: де йому працювати, скільки це коштує, до чого його можна пускати і що робити, коли зламається. Десять етапів, побудованих так, щоб не довелося користуватися терміналом. |
+| **[rils-ukrainskoiu](rils-ukrainskoiu/)** | Рілси українською: знаходить ті, що набрали в рази більше за звичайний рівень свого акаунта, пише й оцінює гачки, складає сценарій зйомки, оцінює профіль. Новий, адаптований з відкритого набору (джерело вказано всередині). |
 
 Далі будуть: офери, воронки, найм, операційка на агентах.
 
