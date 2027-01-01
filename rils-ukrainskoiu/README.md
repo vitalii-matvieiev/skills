@@ -10,7 +10,7 @@
 
 ## Встановлення без терміналу
 
-1. **Завантажте:** [rils-ukrainskoiu.zip](https://github.com/vitalii-matvieiev/skills/releases/latest/download/rils-ukrainskoiu.zip). Розпаковувати не треба.
+1. **Завантажте:** [rils-ukrainskoiu.zip](https://github.com/vitalii-matvieiev/skills/raw/main/downloads/rils-ukrainskoiu.zip). Розпаковувати не треба.
 2. У налаштуваннях Claude, у розділі **Capabilities**, перевірте, що ввімкнено виконання коду та створення файлів.
 3. Відкрийте **Plugins → Add → Upload plugin** і виберіть архів. Якщо у вас замість цього є **Customize**: **Customize → Skills → + → Create skill → Upload a skill**.
 4. Почніть новий чат і опишіть завдання звичайними словами.
